@@ -1,0 +1,147 @@
+.loginpage-container {
+    display: flex;
+    width: 100%;
+    min-height: 100vh;
+    background-color: #f5f7fb;
+}
+
+.loginpage-left {
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+}
+
+.loginpage-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+    transition: 0.3s;
+    border-radius: 24px;
+    width: 100%;
+    background-color: #ffffff;
+    padding: 50px;
+    max-width: 490px;
+    min-height: 600px;
+
+}
+
+.loginpage-card h1 {
+    margin: 0 0 10px;
+    font-size: 32px;
+    text-align: center;
+}
+
+.loginpage-subtitle {
+    margin: 0 0 35px;
+    color: #777777;
+    font-size: 14px;
+    text-align: center;
+}
+
+.loginpage-card form {
+    width: 100%;
+}
+
+.loginpage-card:hover {
+    box-shadow: 0 8px 16px 0 rgba(0, 0, 0, 0.2);
+}
+
+.loginpage-formgroup {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+.loginpage-label {
+    margin-bottom: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #333333;
+}
+
+.loginpage-input {
+    height: 45px;
+    padding: 0 14px;
+    border: 1px solid #d9d9d9;
+    border-radius: 8px;
+    width: 100%;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.loginpage-input:focus {
+    border-color: #1677ff;
+    box-shadow: 0 0 0 2px rgba(22, 119, 255, 0.15);
+}
+
+.loginpage-forgetpass {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: -5px;
+    margin-bottom: 24px;
+}
+
+.loginpage-forgetpass a {
+    color: #1677ff;
+    font-size: 13px;
+    text-decoration: none;
+}
+
+.loginpage-forgetpass a:hover {
+    text-decoration: underline;
+}
+
+.loginpage-actions {
+    width: 100%;
+}
+
+.loginpage-button {
+    width: 100%;
+    height: 45px;
+    font-weight: 600;
+}
+
+.loginpage-right {
+    width: 50%;
+    min-height: 100vh;
+    overflow: hidden;
+}
+
+.loginpage-image {
+    width: 100%;
+    min-height: 100vh;
+    display: block;
+    object-fit: cover;
+}
+
+
+@media(max-width: 900px) {
+    .loginpage-right {
+        display: none;
+    }
+
+    .loginpage-left {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .loginpage-left {
+        padding: 20px;
+    }
+
+    .loginpage-card {
+        min-height: auto;
+        padding: 35px 25px;
+        border-radius: 16px;
+    }
+
+    .loginpage-card h1 {
+        font-size: 26px;
+    }
+}
