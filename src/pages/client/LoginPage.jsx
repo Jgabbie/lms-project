@@ -1,11 +1,8 @@
 import React from 'react'
 import { Button } from 'antd'
-import '../../styles/loginpage.css'
+import '../../styles/client/loginpage.css'
 
 export default function LoginPage() {
-
-
-
 
 
     return (
@@ -43,11 +40,12 @@ export default function LoginPage() {
                         </div>
 
                         <div className='loginpage-actions'>
-                            <button
+                            <Button
+                                type='primary'
                                 className='loginpage-button'
                             >
                                 Login
-                            </button>
+                            </Button>
                         </div>
 
 

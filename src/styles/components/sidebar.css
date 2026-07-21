@@ -1,0 +1,119 @@
+.sidenav {
+    height: 100%;
+    width: 0;
+    position: fixed;
+    z-index: 1000;
+    top: 0;
+    left: 0;
+
+    background-color: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    overflow-x: hidden;
+    padding-top: 60px;
+    transition: 0.3s;
+    border-right: 1px solid rgba(37, 99, 235, 0.2);
+}
+
+.sidebar-profile {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 25px 0 35px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid rgba(37, 99, 235, 0.2);
+}
+
+.sidebar-profile-image {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #0c56f5;
+    margin-bottom: 12px;
+}
+
+
+.sidebar-profile-name {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 700;
+    color: #0c56f5;
+}
+
+
+.sidebar-profile-role {
+    margin-top: 5px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #3f434b;
+}
+
+
+.sidenav a {
+    padding: 14px 24px;
+    text-decoration: none;
+    font-size: 18px;
+    color: #0c56f5;
+    display: block;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.sidenav a:hover {
+    color: #ffffff;
+    background: #2563eb;
+    border-radius: 8px;
+    margin: 0 12px;
+}
+
+.openbtn {
+    color: #2563eb;
+    font-size: 28px;
+    cursor: pointer;
+    margin: 15px;
+}
+
+.sidenav .closebtn {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+
+    width: 40px;
+    height: 40px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: none;
+    border-radius: 50%;
+    background: rgba(37, 99, 235, 0.1);
+
+    color: #2563eb !important;
+    font-size: 20px !important;
+    cursor: pointer;
+
+    transition: all 0.2s ease;
+}
+
+.sidenav .closebtn:hover {
+    background: #2563eb;
+    color: #ffffff !important;
+}
+
+#main {
+    transition: margin-left .5s;
+    padding: 20px;
+}
+
+@media screen and (max-height: 450px) {
+    .sidenav {
+        padding-top: 15px;
+    }
+
+    .sidenav a {
+        font-size: 18px;
+    }
+}
